@@ -17,3 +17,5 @@ But the API can definitely use an overhaul and a re-thinking; a version bump may
 - **Move to a `load()`/`loaded` API**. Currently, `Node` and `Relationship` instances returned as part of `Path` instances aren't "loaded" -- we only know their endpoint URLs. We should consider shifting the API slightly to expose this notion formally of `load()`/`loaded` to go well with `save()`.
 
 - **Cypher DSL**? We could streamline common use cases like fetching multiple nodes, fetching adjacent nodes, filtering, etc. But maybe we should just leave it alone and let clients write Cypher queries just the way they want?
+
+- **Streaming support!** Now that Neo4j can stream its responses, we should strongly consider adding support for clients to react to streams now too, e.g. for Cypher results.
