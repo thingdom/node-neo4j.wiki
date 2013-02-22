@@ -10,6 +10,10 @@ The current version of node-neo4j is pretty functional and feature-complete. You
 
 ## v1.0
 
+Perhaps we can bump the version number to an "official" 1.0 at some point, after we feel like the API is solid for the current architecture.
+
+## v2.0
+
 But the API can definitely use an overhaul and a re-thinking; a version bump may be good for that. Here are some ideas and areas to consider:
 
 - **Indexing**. Should fully flesh out operations (like unindexing) and add first-class support for auto-indexes (currently, client code has to e.g. hardcode the `node_auto_index` name in queries), but should also centralize these operations. Maybe an `Index` class?
