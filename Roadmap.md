@@ -4,13 +4,9 @@ Update: please consider joining our new discussion group if you're interested in
 
 https://groups.google.com/group/node-neo4j
 
-## v0.2
-
-The current version of node-neo4j is pretty functional and feature-complete. You can do most things supported by the Neo4j [REST API](http://docs.neo4j.org/chunked/stable/rest-api.html), including sending custom Cypher queries and Gremlin scripts. We've been using it in production for over a year, and it works just fine.
-
 ## v1.0
 
-We have officially bumped the version number to an "official" 1.0, as the API has been stable for a long time. The only difference is that this "v1" drops Neo4j 1.4 support.
+The current v1.0 of node-neo4j is pretty functional and feature-complete. You can do most things supported by the Neo4j [REST API](http://docs.neo4j.org/chunked/1.9/rest-api.html), including sending custom Cypher queries and Gremlin scripts. We've been using it in production for over a year, and it works just fine.
 
 ## v2.0
 
