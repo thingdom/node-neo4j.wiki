@@ -1,6 +1,6 @@
-This page will serve both a planning and an informational page.
+This page is both a planning and an informational page.
 
-Update: please consider joining our new discussion group if you're interested in this stuff!
+Please consider joining our discussion group if you're interested in this stuff!
 
 https://groups.google.com/group/node-neo4j
 
@@ -12,7 +12,7 @@ The current v1.0 of node-neo4j is pretty functional and feature-complete. You ca
 
 We very likely need to give this library a thorough overhaul for Neo4j 2.0 support. We'll take the opportunity to improve this library in other ways as well. Here are some ideas and areas to consider:
 
-- **Indexing**. Should fully flesh out operations (like unindexing) and add first-class support for auto-indexes (currently, client code has to e.g. hardcode the `node_auto_index` name in queries), but should also centralize these operations. Maybe an `Index` class?
+- **Indexing**. Should add first-class support for auto-indexes (currently, client code has to e.g. hardcode the `node_auto_index` name in queries), but should also centralize index operations in general. Maybe an `Index` class?
 
 - **Node creation**. `GraphDatabase.createNode()` should at least persist automatically now, but we may also want to add a `getOrCreate()` type of method tied to unique indexing and/or mutable Cypher's `CREATE UNIQUE` operation.
 
